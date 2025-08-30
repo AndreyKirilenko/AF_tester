@@ -1,0 +1,28 @@
+#define SETTING     "SETTING"
+#define INFO        "INFO"
+#define FIX         "FIX"
+#define FULL        "FULL"
+#define FILTER      "FILTER"
+
+#define SPEED       "speed"
+#define HEIG        "height"
+//Setting menu
+#define F_CAL       "FOCUS CALIBRATION"
+#define Z_CAL       "ZERO CALIBRATION"
+#define K_HEIGHT    "K-HEIGHT"
+#define K_ADC       "K-ADC"
+#define D_DALAY     "DOWN DALAY (FILTER mode)"
+#define GISTER      "GISTERESIS (FILTER mode)"
+#define Z_MIN       "Z-MIN TIME (sec)"
+#define MAX_HEIGHT  "MAX-HEIGHT"
+#define RES_SET     "RESET SETTINGS"
+#define EXIT        "EXITE"
+// Info
+#define MODEL       "Model: "
+#define CTRL_VER    "Controller ver.: "
+#define PROGR_VER   "Program ver.: "
+#define K_ADC       "K-ADC"
+// Messages
+#define FIX_ENABL   "FIX mode enabled"
+#define TURN_MESSAGE_1       "Turn encoder and"
+#define TURN_MESSAGE_2       "push to set"

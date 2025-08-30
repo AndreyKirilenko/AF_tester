@@ -1,0 +1,5 @@
+gyverlibs/EncButton @ ^3.7.2
+gyverlibs/GyverStepper @ ^2.7
+https://github.com/Tehnoves/Adafruit_st7789.git
+adafruit/Adafruit GFX Library @ ^1.11.11
+https://github.com/SMFSW/Queue.git
